@@ -4,6 +4,7 @@ computer networks course summary
 the course is by: https://www.youtube.com/@sundeepsaradhi
 
 
+<img width="1057" height="591" alt="Screenshot 2026-01-04 185840" src="https://github.com/user-attachments/assets/9f28df77-c121-494f-bd68-35c484b4d7f2" />
 <img width="1439" height="849" alt="Screenshot 2026-01-06 194457" src="https://github.com/user-attachments/assets/629d7a6f-51cd-420a-b91c-71a0033138ae" />
 <img width="418" height="174" alt="Screenshot 2026-01-06 194924" src="https://github.com/user-attachments/assets/7c942f8f-89ac-4c53-ad15-a0fd3651c062" />
 <img width="1158" height="749" alt="Screenshot 2026-01-06 193648" src="https://github.com/user-attachments/assets/5fa60944-fcf4-4ca3-8add-3e6cf11441d4" />
@@ -14,7 +15,6 @@ the course is by: https://www.youtube.com/@sundeepsaradhi
 <img width="993" height="437" alt="Screenshot 2026-01-06 201159" src="https://github.com/user-attachments/assets/3cdd2d32-ae26-4389-8113-d4a5aad11418" />
 <img width="854" height="684" alt="Screenshot 2026-01-06 202549" src="https://github.com/user-attachments/assets/393e1267-d94e-4044-bff9-90684d06516d" />
 <img width="938" height="634" alt="Screenshot 2026-01-10 180711" src="https://github.com/user-attachments/assets/4a60f9c8-ef1e-4979-b687-f2ffa818a884" />
-<img width="1057" height="591" alt="Screenshot 2026-01-04 185840" src="https://github.com/user-attachments/assets/9f28df77-c121-494f-bd68-35c484b4d7f2" />
 <img width="763" height="503" alt="Screenshot 2026-01-04 185908" src="https://github.com/user-attachments/assets/712900be-0f0e-4f37-a428-acfa0fc23cc8" />
 <img width="810" height="488" alt="Screenshot 2026-01-04 185933" src="https://github.com/user-attachments/assets/78b47b9b-9617-430a-bd86-2c19debebccd" />
 <img width="900" height="567" alt="Screenshot 2026-01-04 185954" src="https://github.com/user-attachments/assets/402d678d-9937-41ba-b409-e06f30a413aa" />
