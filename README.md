@@ -6,6 +6,7 @@ the course is by: https://www.youtube.com/@sundeepsaradhi
 
 <img width="1439" height="849" alt="Screenshot 2026-01-06 194457" src="https://github.com/user-attachments/assets/629d7a6f-51cd-420a-b91c-71a0033138ae" />
 <img width="418" height="174" alt="Screenshot 2026-01-06 194924" src="https://github.com/user-attachments/assets/7c942f8f-89ac-4c53-ad15-a0fd3651c062" />
+<img width="1158" height="749" alt="Screenshot 2026-01-06 193648" src="https://github.com/user-attachments/assets/5fa60944-fcf4-4ca3-8add-3e6cf11441d4" />
 <img width="896" height="545" alt="Screenshot 2026-01-06 195800" src="https://github.com/user-attachments/assets/e9e20ee5-253e-4f1b-9157-692519feffd1" />
 <img width="1039" height="566" alt="Screenshot 2026-01-06 200257" src="https://github.com/user-attachments/assets/99b74a1c-a246-4dcc-a891-eb7c40fad344" />
 <img width="1017" height="495" alt="Screenshot 2026-01-06 200821" src="https://github.com/user-attachments/assets/22bdd0e7-3c04-4779-b92f-9b1f337ac967" />
@@ -24,4 +25,3 @@ the course is by: https://www.youtube.com/@sundeepsaradhi
 <img width="1007" height="677" alt="Screenshot 2026-01-04 201620" src="https://github.com/user-attachments/assets/1420c918-5a3f-4186-ae05-24336e166587" />
 <img width="1071" height="720" alt="Screenshot 2026-01-06 191612" src="https://github.com/user-attachments/assets/94281034-5f88-4fde-9667-8520c0a64923" />
 <img width="976" height="139" alt="Screenshot 2026-01-06 192901" src="https://github.com/user-attachments/assets/764b5859-0582-4bc6-9639-c9ace48b8675" />
-<img width="1158" height="749" alt="Screenshot 2026-01-06 193648" src="https://github.com/user-attachments/assets/5fa60944-fcf4-4ca3-8add-3e6cf11441d4" />
